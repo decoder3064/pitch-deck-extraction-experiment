@@ -48,7 +48,8 @@ One well-known deck, seven questions, one run each. Method B took longer and my 
 - [observations.md](observations.md) has my notes from each step
 - [EXPERIMENT - Sheet1.tsv](EXPERIMENT%20-%20Sheet1.tsv) has the questions, answer key, exact model answers and grades
 - [EXPERIMENT - Sheet1.csv](EXPERIMENT%20-%20Sheet1.csv) is an earlier export with the same answers, before I added grades
+- [airbnb/](airbnb) has the seven slide screenshots I tested
 
-The slide images aren't included because they belong to Airbnb.
+The slides belong to Airbnb. I took the screenshots from the SlideShare page linked above.
 
 I used Claude to help plan the experiment and draft this page. I ran the tests and graded the results myself.
